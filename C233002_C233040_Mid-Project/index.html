@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jersey Time</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@2.51.6/dist/full.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="products.js" defer></script>
+</head>
+<body class="bg-gray-100">
+<!-- Navbar with cart -->
+  <nav class="navbar bg-white shadow">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="normal-case text-3xl font-bold text-indigo-700">Jersey Time</a>
+      
+      <!-- Navigation Links -->
+      <div class="hidden lg:flex ml-[650px] space-x-8">
+        <a href="#Home" class="text-xl text-indigo-700 hover:text-indigo-500">Home</a>
+        <a href="#Shop" class="text-xl text-indigo-700 hover:text-indigo-500">Shop</a>
+        <a href="#Reviews" class="text-xl text-indigo-700 hover:text-indigo-500">Reviews</a>
+      </div>
+
+      <!-- Mobile Devices -->
+      <div class="lg:hidden flex items-center">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost">
+            <i class="fa-solid fa-bars text-2xl text-indigo-700"></i>
+          </label>
+          <ul tabindex="0" class="dropdown-content menu p-2 shadow bg-gray-50 rounded-box w-52 mt-4">
+            <li><a href="#Home" class="text-indigo-700 hover:bg-gray-100 bg-gray-50">Home</a></li>
+            <li><a href="#Shop" class="text-indigo-700 hover:bg-gray-100 bg-gray-50">Shop</a></li>
+            <li><a href="#Reviews" class="text-indigo-700 hover:bg-gray-100 bg-gray-50">Reviews</a></li>
+          </ul>
+        </div>
+        
+        <!-- Cart Icon -->
+        <a href="cart.html" title="View Cart" class="ml-4">
+          <i class="fa-solid fa-cart-shopping text-2xl font-bold text-indigo-500"></i>
+        </a>
+      </div>
+
+      <!-- Desktop Cart Icon -->
+      <div class="hidden lg:block">
+        <a href="cart.html" title="View Cart">
+          <i class="fa-solid fa-cart-shopping text-2xl font-bold text-indigo-500"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sliding Banner (Offer section) -->
+        <div id="Home" class="carousel lg:h-[550px] w-full bg-indigo-500">
+            <!-- Slide 1 -->
+            <div id="slide1" class="carousel-item relative w-full">
+              <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                <!-- Text content -->
+                 <div class="space-y-7 flex-1 my-auto">
+                    <h2 class="text-6xl font-bold text-white">
+                        40% Discount<br>on Pelestine<br>Jersey
+                    </h2>
+                 </div>
+                 <!-- Image content -->
+                  <div class="flex-1">
+                    <img class="w-full h-full" src="./images/banner/pelestine-banner.webp" alt="" />
+                  </div>
+              </div>
+              <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide4" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❮</a>
+                <a href="#slide2" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❯</a>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div id="slide2" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                  <!-- Text content -->
+                   <div class="space-y-7 flex-1 my-auto">
+                      <h2 class="text-6xl font-bold text-white">
+                          30% Discount<br>on Argentina<br>Jersey
+                      </h2>
+                   </div>
+                   <!-- Image content -->
+                    <div class="flex-1">
+                      <img class="w-full h-full" src="./images/banner/argentina-banner.jpg" alt="" />
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                  <a href="#slide1" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❮</a>
+                  <a href="#slide3" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❯</a>
+                </div>
+              </div>
+            <!-- Slide 3 -->
+            <div id="slide3" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                  <!-- Text content -->
+                   <div class="space-y-7 flex-1 my-auto">
+                      <h2 class="text-6xl font-bold text-white">
+                          20% Discount<br>on Barcelona<br>Jersey
+                      </h2>
+                   </div>
+                   <!-- Image content -->
+                    <div class="flex-1">
+                      <img class="w-full h-full" src="./images/banner/baeca-banner.jpg" alt="" />
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                  <a href="#slide2" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❮</a>
+                  <a href="#slide4" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❯</a>
+                </div>
+              </div>
+            <!-- Slide 4 -->
+            <div id="slide4" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                  <!-- Text content -->
+                   <div class="space-y-7 flex-1 my-auto">
+                      <h2 class="text-6xl font-bold text-white">
+                          20% Discount<br>on Inter Milan<br>Jersey
+                      </h2>
+                   </div>
+                   <!-- Image content -->
+                    <div class="flex-1">
+                      <img class="w-full" src="./images/banner/inter-banner.jpg" alt="" />
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                  <a href="#slide3" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❮</a>
+                  <a href="#slide1" class="btn btn-circle font-thin text-3xl btn-outline text-black border-none">❯</a>
+                </div>
+              </div>
+        </div>
+
+<!-- Product Cards Section -->
+<section id="Shop" class="container mx-auto my-8">
+    <h2 class="text-3xl font-bold mb-6 text-indigo-700 text-center">Check Our Jerseys</h2>
+    <div id="product-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 m-12">
+      <!-- Product 1 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/pelestine-home.jfif" alt="pelestine-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Pelestine Home Jersey</h2>
+          <p class="text-lg font-semibold text-red-600">40% Discount</p>
+          <p class="text-lg font-semibold text-green-600 price">$ 90.99</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-1" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-1" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-1" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-1" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-1" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-1">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-1">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/images.jfif" alt="argentina-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Argentina Home Jersey</h2>
+          <p class="text-lg font-semibold text-red-600">30% Discount</p>
+          <p class="text-lg font-semibold text-green-600 price">$ 105.72</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-2" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-2" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-2" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-2" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-2" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-2">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-2">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/inter-home.jfif" alt="inter-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Inter Milan Home Jersey</h2>
+          <p class="text-lg font-semibold text-red-600">20% Discount</p>
+          <p class="text-lg font-semibold text-green-600 price">$ 113.29</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-3" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-3" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-3" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-3" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-3" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-3">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-3">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 4 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/barcelona-home.jfif" alt="barcelona-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">FC Barcelona Home Jersey</h2>
+          <p class="text-lg font-semibold text-red-600">20% Discount</p>
+          <p class="text-lg font-semibold text-green-600 price">$ 115.25</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-4" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-4" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-4" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-4" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-4" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-4">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-4">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/portugal-home 1.jpg" alt="portugal-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Portugal Home Jersey</h2>
+          <p class="text-lg font-semibold text-green-600 price">$ 108.00</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-5" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-5" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-5" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-5" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-5" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-5">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-5">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 6 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/france-home.jfif" alt="france-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">France Home Jersey</h2>
+          <p class="text-lg font-semibold text-green-600 price">$ 102.04</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-6" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-6" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-6" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-6" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-6" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-6">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-6">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 7 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/rma-home.jfif" alt="rma-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Real Madrid Home Jersey</h2>
+          <p class="text-lg font-semibold text-green-600 price">$ 20.45</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-7" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-7" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-7" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-7" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-7" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-7">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-7">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 8 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/psg-home.jpg" alt="psg-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Paris SG Home Jersey</h2>
+          <p class="text-lg font-semibold text-green-600 price">$ 111.92</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-8" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-8" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-8" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-8" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-8" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-8">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-8">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 9 -->
+      <div class="card bg-white shadow-md p-4">
+        <figure><img src="./images/shop/croasia-away.webp" alt="croasia-jersey" class="h-60 object-cover" /></figure>
+        <div class="card-body">
+          <h2 class="card-title text-black font-semibold">Croasia Away Jersey</h2>
+          <p class="text-lg font-semibold text-green-600 price">$ 94.78</p>
+      
+          <div class="rating">
+            <input type="radio" name="rating-9" class="reting-sm mask mask-star-2 bg-green-500" aria-label="1 star" checked="checked" />
+            <input type="radio" name="rating-9" class="reting-sm mask mask-star-2 bg-green-500" aria-label="2 star" />
+            <input type="radio" name="rating-9" class="reting-sm mask mask-star-2 bg-green-500" aria-label="3 star" />
+            <input type="radio" name="rating-9" class="reting-sm mask mask-star-2 bg-green-500" aria-label="4 star" />
+            <input type="radio" name="rating-9" class="reting-sm mask mask-star-2 bg-green-500" aria-label="5 star" />
+          </div>
+      
+          <div class="flex justify-between mt-2">
+            <a href="cart.html"><button class="btn btn-sm btn-success add-btn text-white" data-id="product-9">Add to
+                Cart</button></a>
+            <a href="cart.html"><button class="btn btn-sm btn-error remove-btn text-white" data-id="product-9">Remove from
+                Cart</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customers section -->
+    <section id="Reviews" class="my-24 bg-gray-300 p-8 md:p-24 rounded-xl shadow-md">
+      <h3 class="text-5xl text-indigo-700 font-bold text-center mb-12">Our Customers say</h3>
+      <!-- Customers Cards -->
+      <div class="grid place-items-center grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-12 gap-20">
+          <!-- Customer 1 -->
+          <div class="card bg-white shadow-md">
+              <figure>
+                  <div class="avatar">
+                      <div class="w-24 rounded-full mt-8">
+                        <img src="./images/Customers/Sophia.jfif" alt="" />
+                      </div>
+                    </div>
+              </figure>
+              <div class="card-body space-y-3 place-items-center">
+                <p class="w-5/7 text-center text-gray-700">
+                  "Loved the quick delivery and the jersey quality is top-notch! Will shop again for sure."
+                </p>
+                <p class="text-indigo-500">Sophia R.</p>
+              </div>
+            </div>
+          <!-- Customer 2 -->
+          <div class="card bg-white shadow-md">
+              <figure>
+                  <div class="avatar">
+                      <div class="w-24 rounded-full mt-8">
+                        <img src="./images/Customers/Daniel.jfif" alt="" />
+                      </div>
+                    </div>
+              </figure>
+              <div class="card-body space-y-3 place-items-center">
+                <p class="w-5/7 text-center text-gray-700">
+                  "Great customer service and the fit was perfect—highly recommend Jersey Time."
+                </p>
+                <p class="text-indigo-500">Daniel M.</p>
+              </div>
+            </div>
+          <!-- Customer 3 -->
+          <div class="card bg-white shadow-lg">
+              <figure>
+                  <div class="avatar">
+                      <div class="w-24 rounded-full mt-8">
+                        <img src="./images/Customers/Ayesha.jfif" alt="" />
+                      </div>
+                    </div>
+              </figure>
+              <div class="card-body space-y-3 place-items-center">
+                <p class="w-5/7 text-center text-gray-700">
+                  "The designs are exactly as shown online, super happy with my purchase from Jersey Time!"
+                </p>
+                <p class="text-indigo-500">Ayesha T.</p>
+              </div>
+            </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-700 py-4 text-center text-white">
+    <p>&copy; 2025 Jersey Time. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
